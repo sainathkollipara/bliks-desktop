@@ -15,9 +15,17 @@ macOS 13+ · Apple Silicon · Free during beta
 
 ### Install
 1. Open the `.dmg` and drag **bliks** to Applications.
-2. First launch: right-click → **Open** (beta builds aren't notarized yet).
-3. Follow onboarding — sign in with your bliks account and connect your Claude
-   subscription (Claude Pro/Max via Claude Code) or an Anthropic API key.
+2. First launch: right-click the app → **Open** → **Open** (beta builds aren't
+   notarized yet). On macOS Sequoia, go instead to **System Settings →
+   Privacy & Security** and click **"Open Anyway"** next to bliks.
+3. If macOS still blocks it, run once in Terminal:
+   `xattr -cr /Applications/bliks.app` — then open normally.
+4. Follow onboarding — sign in with your bliks account and connect your Claude
+   subscription (Claude Pro/Max via Claude Code) or an Anthropic API key. Add
+   your ChatGPT plan (Codex CLI) or OpenAI key later in Settings → Providers.
+
+> Seeing **"bliks is damaged and can't be opened"**? That was a v0.2.0 packaging
+> bug — download the latest build above (v0.2.1+) and it won't happen.
 
 ## How it works
 
