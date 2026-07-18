@@ -30,4 +30,4 @@ macOS 13+ · Apple Silicon · Free during beta
   decisions, open tasks, and carry-forward context.
 
 This repository hosts releases. Get your bliks account at
-[storyboard-pied-ten.vercel.app](https://storyboard-pied-ten.vercel.app).
+[bliks](https://bliks.info).
